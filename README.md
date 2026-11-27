@@ -3,6 +3,14 @@
 # Info about the versions
 In this repositorie is every version of D.eSystem,all versions under D.eSystem 6 were simlations and OS prototypes,every version under D.eSystem 5 was written in Python. Every version under D.eSystem 4 runs in a online compiler and is not on github.
 
+# D.eSystem 6.2.0
+D.eSystem 6.2.0 fixed a major bug in the D.eShell, D.eSystem 6.2.0 also redesigns the UI of the desktop.
+find D.eSystem 6.2.0 here: https://github.com/D-electronics-scratch/D.eSystem_6/releases/tag/v.6.2.0
+
+# D.eSystem 6.1.9
+D.eSystem 6.1.9 fixed a lot of bugs in the Calculator and made the calculator way more stable.
+find D.eSystem 6.1.9 here: https://github.com/D-electronics-scratch/D.eSystem_6/releases/tag/v.6.1.9
+
 # D.eSystem 6.1.8.5
 D.eSystem 6.1.8.5 introduces a new debug platform for FAT32 in D.eSystem,it also fixed a major bug.
 find D.eSystem 6.1.8.5 here: https://github.com/D-electronics-scratch/D.eSystem_6/releases/tag/v.6.1.8.5
